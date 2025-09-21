@@ -26,7 +26,19 @@ package discovery you can register it manually in your `config/app.php` file:
     BladeMinifyPlus\BladeMinifyPlusServiceProvider::class,
 ],
 ```
+## Version Compatibility & Middleware Registration
 
+This package provides a `MinifyHtmlMiddleware`. How you register and use it depends on your Laravel version.
+
+### Laravel 10 (and earlier)
+Register an alias in `app/Http/Kernel.php` (in newer Laravel 10 apps the property is called `$middlewareAliases`; older apps may still use `$routeMiddleware`):
+```php
+// app/Http/Kernel.php
+protected $middlewareAliases = [
+    // ...
+    'minify' => \BladeMinifyPlus\Middleware\MinifyHtmlMiddleware::class,
+];
+```
 ## Configuration
 
 Publish the configuration file to customize the behaviour:
