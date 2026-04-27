@@ -1,6 +1,6 @@
 {
     "name": "shemshad/laravel-blade-minify-plus",
-    "description": "Minify the final HTML output of your Laravel Blade views without breaking your pages. Supports Laravel versions 8 through 12.",
+    "description": "Minify final Laravel Blade HTML safely with first-class Laravel 8-13 support and beginner-friendly configuration.",
     "keywords": ["laravel", "blade", "minify", "html", "middleware"],
     "type": "library",
     "license": "MIT",
@@ -12,7 +12,7 @@
     ],
     "require": {
         "php": ">=8.1",
-        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0|^13.0",
         "voku/html-min": "^4.5"
     },
     "autoload": {
